@@ -1,0 +1,109 @@
+.gridsteps {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 14px;
+    row-gap: 20px;
+}
+
+@media (max-width: 750px) {
+    .gridsteps {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .titletag .view {
+        line-height: 15px;
+    }
+}
+
+@media(min-width: 751px) and (max-width: 999px) {
+    .gridsteps {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1000px) {
+    .gridsteps {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+.video-set {
+    display: inline-block;
+}
+
+.thumb {
+    width: 100%;
+    display: inline-block;
+}
+
+.thumb-row {
+    position: relative;
+}
+
+.time {
+    position: absolute;
+    background-color: black;
+    color: white;
+    bottom: 10px;
+    right: 7px;
+    border-radius: 6px;
+    padding: 4px;
+    font-size: small;
+    font-family: Roboto, Arial;
+}
+
+.grid-setup {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    margin-top: 0px;
+    flex: 1;
+}
+.grid-setup img{
+    cursor: pointer;
+}
+* {
+    box-sizing: border-box;
+}
+
+.desc {
+    width: auto;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.channelname,
+.view {
+    font-size: 14px;
+    color: gray;
+    line-height: 8px;
+}
+
+.prfle {
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: 10px;
+
+}
+
+.profimg {
+    border-radius: 400px;
+    width: 40px;
+}
+
+.titletag {
+    line-height: 15px;
+    font-family: Roboto, Arial;
+}
+
+.titletag p {
+    cursor: pointer;
+}
+.titletag a{
+    text-decoration: solid;
+    color: black;
+}
+.titletag .channelname:hover{
+    color: black;
+    transition: color 0.3s;
+}

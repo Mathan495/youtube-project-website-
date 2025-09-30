@@ -1,0 +1,194 @@
+.headspart{
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(221, 220, 220);
+}
+
+.leftside{
+    display: flex;
+    align-items: center;
+    padding: 8px;
+}
+.hambicon{
+    height: 28px;
+    margin-left: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.youtubelogos{
+    height: 20px;
+    margin-left: 18px;
+    margin-top: px;
+    cursor: pointer;
+}
+
+.middlepart{
+    flex: 1;
+    margin-left: px;
+    margin-right: 35px;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+}
+.searchbar{
+    height: 36px;
+    flex: 1;
+    padding-left: 14px;
+    font-size: 15px;
+    border-radius: 1px;
+    border-style: solid;
+    border-color: rgb(192, 192, 192) ;
+    margin-left: -1px;
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+    width: 0;
+}
+.searchico{
+    height: 36px;
+    width: 50px;
+    border-width: 1px;
+    background-color: rgb(240, 240, 240);
+    border-color: rgb(192, 192, 192) ;
+    margin-left: -1px;
+    margin-right: 10px;
+    border-style: solid;
+}
+
+.searchico,
+.voice,
+.uplicon,
+.youticon,
+.notficon{
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchico .tooltip,
+.voice .tooltip,
+.uplicon .tooltip,
+.youticon .tooltip,
+.notficon .tooltip{
+    position: absolute;
+    background-color: rgb(116, 106, 106);
+    color: white;
+    padding: 5px;
+    font-family: Roboto,Arial;
+    font-size: 12px;
+    bottom: -30px;
+    border-radius: 2px;
+    opacity: 0;
+    transition: opacity 0.15s;
+}
+.searchico:hover .tooltip,
+.voice:hover .tooltip,
+.uplicon:hover .tooltip,
+.youticon:hover .tooltip,
+.notficon:hover .tooltip{
+    opacity: 1;
+}
+.searbut{
+    height: 27px;
+    margin-top: 4px;
+    background-color: rgba(245, 245, 245);
+}
+.voice{
+    border-radius: 600px;
+    border: none;
+    height: 40px;
+    width: 40px;
+    
+}
+.voicebuts{
+    height: 27px;
+    margin-top: 4px;
+}
+.rightside{
+    width: 180px;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.uplods{
+    height: 24px;
+}
+.youtsicon{
+    height: 24px;
+}
+.notficon{
+    position: relative;
+}
+.notify{
+height: 24px;
+}
+
+.count{
+    position: absolute;
+    background-color: rgb(218, 0, 0);
+    color: white;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    font-size: small;
+    border-radius: 300px;
+    top: -5px;
+    right: -3px;
+}
+.profilepic{
+    height: 32px;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.searchico,
+.voice,
+.uplicon,
+.youticon,
+.notficon,
+.profilepic{
+    cursor: pointer;
+}
+
+.sidepart{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    background-color: white;
+    width: 72px;
+    z-index: 200;
+    padding-top: 5px;
+}
+.sidebar{
+    height: 96px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+}
+.sidebar:hover{
+    background-color: gray;
+}
+.sidebar img{
+    height: 36px;
+    margin-bottom: 4px;
+}
+
+.sidebar div{
+    font-family: Roboto,Arial;
+    font-size: 10px;
+}
